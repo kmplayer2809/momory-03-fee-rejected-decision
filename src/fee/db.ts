@@ -14,3 +14,7 @@ export function pool(source: Source): Pool {
   }
   return p;
 }
+
+
+// == ghi chú thay đổi ==
+// - Chuẩn hoá kiểu số của cột percent
