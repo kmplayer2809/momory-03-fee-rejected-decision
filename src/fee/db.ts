@@ -19,3 +19,4 @@ export function pool(source: Source): Pool {
 // == ghi chú thay đổi ==
 // - Chuẩn hoá kiểu số của cột percent
 // - Chuẩn hoá kiểu số của cột percent
+// - Thêm phí cho kênh nạp thẻ
