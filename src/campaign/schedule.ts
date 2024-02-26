@@ -12,3 +12,4 @@ export function activeAt(campaigns: Campaign[], now: Date): Campaign[] {
 // == ghi chú thay đổi ==
 // - Ghi chú định dạng thời gian chiến dịch
 // - Kiểm tra phần trăm giảm hợp lệ
+// - Kiểm tra phần trăm giảm hợp lệ
