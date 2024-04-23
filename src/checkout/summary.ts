@@ -16,3 +16,4 @@ export function summaryLines(q: Quote): string[] {
 // - Sửa typo ở màn hình xác nhận
 // - Hiển thị Miễn phí khi phí bằng 0
 // - Thêm kiểu Quote cho báo giá
+// - Thêm kiểu Quote cho báo giá
