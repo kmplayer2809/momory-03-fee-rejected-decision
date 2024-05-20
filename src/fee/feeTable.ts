@@ -17,3 +17,4 @@ export async function currentFees(): Promise<Map<string, FeeRule>> {
 // == ghi chú thay đổi ==
 // - Thêm test cho phí phần trăm
 // - Chuẩn hoá kiểu số của cột percent
+// - Log kênh không có trong bảng phí
