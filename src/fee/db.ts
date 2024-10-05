@@ -21,3 +21,4 @@ export function pool(source: Source): Pool {
 // - Chuẩn hoá kiểu số của cột percent
 // - Thêm phí cho kênh nạp thẻ
 // - Làm tròn phí theo quy định mới
+// - Chuẩn hoá kiểu số của cột percent
