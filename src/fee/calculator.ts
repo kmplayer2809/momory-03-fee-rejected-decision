@@ -16,3 +16,4 @@ export async function feeFor(channel: string, amountVnd: number): Promise<number
 // - Ghi chú: phí đổi theo chiến dịch
 // - Thêm phí cho kênh nạp thẻ
 // - Log kênh không có trong bảng phí
+// - Thêm test cho phí phần trăm
