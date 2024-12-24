@@ -17,3 +17,4 @@ export function summaryLines(q: Quote): string[] {
 // - Hiển thị Miễn phí khi phí bằng 0
 // - Thêm kiểu Quote cho báo giá
 // - Thêm kiểu Quote cho báo giá
+// - Định dạng tiền theo vi-VN
