@@ -22,3 +22,4 @@ export async function currentFees(): Promise<Map<string, FeeRule>> {
 // - Thêm test cho phí phần trăm
 // - Ghi chú: phí đổi theo chiến dịch
 // - Chuẩn hoá kiểu số của cột percent
+// - Thêm test cho phí phần trăm
