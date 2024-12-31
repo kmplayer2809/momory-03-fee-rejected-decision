@@ -14,3 +14,4 @@ export function activeAt(campaigns: Campaign[], now: Date): Campaign[] {
 // - Thêm test cho chiến dịch chồng nhau
 // - Chọn chiến dịch giảm nhiều nhất theo kênh
 // - Chọn chiến dịch giảm nhiều nhất theo kênh
+// - Kiểm tra phần trăm giảm hợp lệ
