@@ -28,3 +28,4 @@ export function bestFor(campaigns: Campaign[], channel: string): Campaign | unde
 // - Chọn chiến dịch giảm nhiều nhất theo kênh
 // - Kiểm tra phần trăm giảm hợp lệ
 // - Bỏ chiến dịch đã tắt khỏi danh sách
+// - Ghi chú định dạng thời gian chiến dịch
