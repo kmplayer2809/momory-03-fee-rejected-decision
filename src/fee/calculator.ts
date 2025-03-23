@@ -19,3 +19,4 @@ export async function feeFor(channel: string, amountVnd: number): Promise<number
 // - Thêm test cho phí phần trăm
 // - Chuẩn hoá kiểu số của cột percent
 // - Làm tròn phí theo quy định mới
+// - Thêm test cho phí phần trăm
